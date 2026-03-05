@@ -1,0 +1,7 @@
+{
+  "slug": "xiaohongshu-api",
+  "name": "小红书数据API",
+  "version": "1.0.0",
+  "description": "小红书数据获取 - TikHub API",
+  "tags": ["xiaohongshu", "api", "data", "social-media"]
+}
